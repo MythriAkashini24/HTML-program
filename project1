@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+</head>
+   <body style="background-color:gray; font-family:Arial;">
+    <h1  style="font-size:30px; text-align:center;">
+Chinni's cafe
+</h1>
+  <p  style="text-align:center; color:gray;">
+special for dessert's
+</p>
+  <h2>Our Story</h2>
+  <p>how our cafe started is with in the small span of time we decide to keep the this cafe</p>
+  <p>Then we stared this cafe with low budget with some deserts</p>
+  <img src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400"
+  
+  
+</body>
+</html>
