@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+   <style>
+        body {
+            background-color: #F2F1EE;
+            font-family: system-ui;
+        }
+
+        h1 {
+            font-size: 80px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 3px;
+        }
+  blockquote{
+    background-color:white;
+    border-radius: 20px;
+    padding: 20px 24px;
+    margin: 16px 0;
+    font-size: 20px;
+  }
+ mark{
+   background-color: #FFE8D6;
+  }
+  </style>
+</head>
+<body style="background-color:#F2F1EE; font-family:system-ui;">
+
+  <h1 style="font-size:80px; text-align:center;">Kai's Café</h1>
+  <p style="text-align:center; color:gray;">Fresh coffee, warm croissants, and the best pancakes in town.</p>
+
+  <h2>Our Story</h2>
+  <p>Kai opened this little café in 2020 with one coffee machine and a big dream.</p>
+  <p>Today we bake everything fresh every morning, right here in our own kitchen.</p>
+  <img src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400" style="border-radius:20px;">
+  <h2>today's specials</h2>
+  <p>One of the most delicious vegetarian food items is Paneer Butter Masala. It is a popular Indian dish known for its rich, creamy texture and delicious taste. It is prepared using soft paneer cubes cooked in a thick gravy made with tomatoes, butter, cream, and aromatic spices. The dish has a perfect balance of sweetness and spiciness, making it a favorite among food lovers. Paneer Butter Masala is usually served with butter naan, roti, or jeera rice. It is a perfect choice for lunch, dinner, and special occasions. 😋 the old price is<del>250</del><ins>100</ins>
+  <p> do not miss this <mark>offer</mark>
+    <h2>Guest Reviews</h2>
+
+<blockquote>
+    <p>"The food was delicious, and the service was excellent. I loved the Paneer Butter Masala!"</p>
+</blockquote>
+<p>— Rahul</p>
+
+<blockquote>
+    <p>"A wonderful café with a cozy atmosphere and tasty vegetarian dishes. I will visit again!"</p>
+</blockquote>
+<p>— Priya</p>
+<p>Featured in <cite>Food & Travel Magazine</cite>.</p>
+</body>
+</html>
